@@ -1,0 +1,9 @@
+# Secrets et données locales : ne JAMAIS les envoyer sur GitHub
+.env
+key.txt
+data.json
+data.json.*
+*.sqlite
+*.sqlite-*
+node_modules/
+*.log
